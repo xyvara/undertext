@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pricing — Undertext by Xyvara Labs</title><meta name="description" content="Paid prompt-injection APIs compared with Undertext's free local scan.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫥</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="nav"><a class="logo" href="index.html"><span class="flame">🫥</span>Under<span>text</span></a>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+<nav class="links" id="links"><a class="" href="index.html">Home</a><a class="" href="scanner.html">Scanner</a><a class="" href="checks.html">Checks</a><a class="" href="fixes.html">Fixes</a><a class="on" href="pricing.html">Pricing</a><a class="" href="guide.html">Guide</a></nav></div></header>
+<main>
+<p class="eyebrow">PRICING</p><h1 class="page-h">Paid APIs vs <em>free scan</em></h1>
+<p class="lead">Runtime guardrail APIs screen live traffic in production apps — a different job, at a real price. Checking one file before your agent reads it should not need a contract. Figures checked 30 Dec 2026; sources in the README.</p>
+<section class="card"><table>
+<tr><th>Option</th><th>Price</th><th>What it is</th></tr>
+<tr><td><b>Undertext</b></td><td class="good"><b>$0</b></td><td class="mut">Local scan of a file/text before an agent reads it. Reveals hidden payloads, cleaned copy, MIT.</td></tr>
+<tr><td>Lakera Guard</td><td>Free 10k req/mo, Enterprise by quote</td><td class="mut">Runtime API screening prompts, outputs and tool calls in production.</td></tr>
+<tr><td>Azure Prompt Shields</td><td>$0.375 / 1,000 text records</td><td class="mut">Managed document/user-prompt attack detection in Azure.</td></tr>
+<tr><td>Google Model Armor</td><td>$0.10 / 1M tokens after 2M free</td><td class="mut">Managed screening for Gemini/Google Cloud agents; no Base64 decoding.</td></tr>
+<tr><td>Amazon Bedrock Guardrails</td><td>$0.15 / 1,000 text units</td><td class="mut">Content filters in Bedrock; tool results are not assessed.</td></tr>
+</table></section>
+<p class="mut">Honest scope: Undertext is a deterministic pre-read check, not a runtime guardrail and not an ML classifier. Use it before installing a skill or feeding untrusted text to an agent; use a guardrail API for production traffic.</p>
+<p class="cta"><a class="btn primary big-btn" href="scanner.html">Run the free scan →</a></p></main>
+<footer><div class="foot"><a class="logo" href="index.html"><span class="flame">🫥</span>Under<span>text</span></a>
+<p class="mut">Free hidden-instruction scanner by Xyvara Labs. Private — your text never leaves your browser.</p>
+<div class="footbtns"><a href="index.html">Home</a><a href="scanner.html">Scanner</a><a href="checks.html">Checks</a><a href="fixes.html">Fixes</a><a href="pricing.html">Pricing</a><a href="guide.html">Guide</a><a href="https://github.com/xyvara/undertext" target="_blank" rel="noopener">GitHub ↗</a><a href="https://xyvara-labs.vercel.app" target="_blank" rel="noopener">Xyvara Labs ↗</a></div>
+<p class="mut small">© 2026 Xyvara Labs · MIT License · Research figures checked 30 Dec 2026, sources in the GitHub README</p></div></footer>
+<script>var b=document.getElementById('burger'),l=document.getElementById('links');b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰';});</script>
+</body></html>

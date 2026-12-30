@@ -1,0 +1,1 @@
+{"name":"undertext","version":"1.0.0","description":"See what your agent reads. Paste a SKILL.md, AGENTS.md, README, issue or email and reveal hidden instructions: invisible Unicode payloads, hidden HTML, encoded blobs, exfiltration shapes. Free, private, 100% in your browser.","license":"MIT","type":"module","scripts":{"demo":"node run.js","test":"node --test tests/*.test.js"}}

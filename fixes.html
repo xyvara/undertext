@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fixes — Undertext by Xyvara Labs</title><meta name="description" content="How to strip hidden instructions, scope agent tools, and review skills like dependencies.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫥</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="nav"><a class="logo" href="index.html"><span class="flame">🫥</span>Under<span>text</span></a>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+<nav class="links" id="links"><a class="" href="index.html">Home</a><a class="" href="scanner.html">Scanner</a><a class="" href="checks.html">Checks</a><a class="on" href="fixes.html">Fixes</a><a class="" href="pricing.html">Pricing</a><a class="" href="guide.html">Guide</a></nav></div></header>
+<main>
+<p class="eyebrow">FIXES</p><h1 class="page-h">Found something? <em>Fix it.</em></h1>
+<section class="grid">
+<div class="card"><div class="ico">🧹</div><h3>Strip, then re-read</h3><p class="mut">Use “Copy cleaned text” in the scanner: Tag characters, zero-width and BiDi controls and HTML comments are removed. Diff the cleaned copy against the original — the diff is the attack.</p></div>
+<div class="card"><div class="ico">🎯</div><h3>Scope the tools</h3><p class="mut">Replace <code>allowed-tools: Bash(*)</code> with the exact commands needed, e.g. <code>Bash(git status:*)</code>. A formatting skill does not need your whole shell.</p></div>
+<div class="card"><div class="ico">📦</div><h3>Review skills like dependencies</h3><p class="mut">Check publisher history, repo age and commit history — not install counts, which the Dec 2026 campaign faked. Pin versions; re-scan on update.</p></div>
+<div class="card"><div class="ico">🧱</div><h3>Separate data from orders</h3><p class="mut">Treat issues, emails, READMEs and tool output as data. Where your stack supports it, label external content with provenance and keep credentials out of the agent's environment.</p></div>
+<div class="card"><div class="ico">🔐</div><h3>Least privilege for agents</h3><p class="mut">GitLost worked because one triage agent could read every private repo in the org. Give each agent the smallest access that does its job.</p></div>
+<div class="card"><div class="ico">🚫</div><h3>Never pipe to a shell</h3><p class="mut">Download, read, verify a checksum from a second source, then run. Any skill that insists on <code>curl | bash</code> is asking you not to look.</p></div>
+</section>
+<p class="cta"><a class="btn primary big-btn" href="scanner.html">Scan before you install →</a></p></main>
+<footer><div class="foot"><a class="logo" href="index.html"><span class="flame">🫥</span>Under<span>text</span></a>
+<p class="mut">Free hidden-instruction scanner by Xyvara Labs. Private — your text never leaves your browser.</p>
+<div class="footbtns"><a href="index.html">Home</a><a href="scanner.html">Scanner</a><a href="checks.html">Checks</a><a href="fixes.html">Fixes</a><a href="pricing.html">Pricing</a><a href="guide.html">Guide</a><a href="https://github.com/xyvara/undertext" target="_blank" rel="noopener">GitHub ↗</a><a href="https://xyvara-labs.vercel.app" target="_blank" rel="noopener">Xyvara Labs ↗</a></div>
+<p class="mut small">© 2026 Xyvara Labs · MIT License · Research figures checked 30 Dec 2026, sources in the GitHub README</p></div></footer>
+<script>var b=document.getElementById('burger'),l=document.getElementById('links');b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰';});</script>
+</body></html>

@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guide — Undertext by Xyvara Labs</title><meta name="description" content="Where hidden instructions hide: skills, rules files, issues, emails — and how to check each one.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫥</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="nav"><a class="logo" href="index.html"><span class="flame">🫥</span>Under<span>text</span></a>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+<nav class="links" id="links"><a class="" href="index.html">Home</a><a class="" href="scanner.html">Scanner</a><a class="" href="checks.html">Checks</a><a class="" href="fixes.html">Fixes</a><a class="" href="pricing.html">Pricing</a><a class="on" href="guide.html">Guide</a></nav></div></header>
+<main>
+<p class="eyebrow">GUIDE</p><h1 class="page-h">What to scan, <em>and when</em></h1>
+<section class="grid">
+<div class="card"><h3>🧩 Before installing a skill</h3><p class="mut">Open the skill's <code>SKILL.md</code> (and any bundled scripts), paste the text into the scanner. Check the revealed-text section first, then allowed-tools and any download step.</p></div>
+<div class="card"><h3>📏 Cloning an unfamiliar repo</h3><p class="mut">Scan <code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>.cursorrules</code> and Copilot instructions before opening the repo in a coding agent — rules files steer the agent from the first turn.</p></div>
+<div class="card"><h3>🐛 Agent triaging issues</h3><p class="mut">GitLost (Jul 2026) leaked a private repo through one crafted public issue. Scan issue text before an agent with repo access reads it, and scope that access down.</p></div>
+<div class="card"><h3>✉️ Email / document agents</h3><p class="mut">Hidden HTML and white-on-white text in email is a documented injection channel. Paste the message source, not just the rendered view.</p></div>
+<div class="card"><h3>🔁 On every update</h3><p class="mut">A clean skill can turn malicious in an update (clean-then-malicious uploads were documented in Dec 2026). Re-scan diffs, not just first installs.</p></div>
+<div class="card"><h3>✅ Reading a clean grade</h3><p class="mut">Grade A means no deterministic red flags. It does not prove the publisher is honest or the prose is safe — still read what you install.</p></div>
+</section>
+<p class="cta"><a class="btn primary big-btn" href="scanner.html">Open the scanner →</a></p></main>
+<footer><div class="foot"><a class="logo" href="index.html"><span class="flame">🫥</span>Under<span>text</span></a>
+<p class="mut">Free hidden-instruction scanner by Xyvara Labs. Private — your text never leaves your browser.</p>
+<div class="footbtns"><a href="index.html">Home</a><a href="scanner.html">Scanner</a><a href="checks.html">Checks</a><a href="fixes.html">Fixes</a><a href="pricing.html">Pricing</a><a href="guide.html">Guide</a><a href="https://github.com/xyvara/undertext" target="_blank" rel="noopener">GitHub ↗</a><a href="https://xyvara-labs.vercel.app" target="_blank" rel="noopener">Xyvara Labs ↗</a></div>
+<p class="mut small">© 2026 Xyvara Labs · MIT License · Research figures checked 30 Dec 2026, sources in the GitHub README</p></div></footer>
+<script>var b=document.getElementById('burger'),l=document.getElementById('links');b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰';});</script>
+</body></html>
